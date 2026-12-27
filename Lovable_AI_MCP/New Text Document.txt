@@ -1,0 +1,3 @@
+Enter application description or press Enter to check previous app: Create a student management system with add, delete, update and search functionality.
+Enter Workspace ID: f04636e88296776a524f
+Type BUILD to use Lovable credits: BUILD

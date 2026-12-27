@@ -1,0 +1,4 @@
+last_build.json
+.env
+__pycache__/
+.venv/
